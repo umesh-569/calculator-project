@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/calculator-project/static/css/main.f4172bde.css",
+    "main.js": "/calculator-project/static/js/main.1cec8223.js",
+    "static/js/453.30b05581.chunk.js": "/calculator-project/static/js/453.30b05581.chunk.js",
+    "index.html": "/calculator-project/index.html",
+    "main.f4172bde.css.map": "/calculator-project/static/css/main.f4172bde.css.map",
+    "main.1cec8223.js.map": "/calculator-project/static/js/main.1cec8223.js.map",
+    "453.30b05581.chunk.js.map": "/calculator-project/static/js/453.30b05581.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f4172bde.css",
+    "static/js/main.1cec8223.js"
+  ]
+}
